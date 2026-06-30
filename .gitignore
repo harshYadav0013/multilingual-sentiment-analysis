@@ -4,6 +4,10 @@
 # Python cache
 __pycache__/
 
+# Temporary notebooks
+TEMP.ipynb
+
+
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
